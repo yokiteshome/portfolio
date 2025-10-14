@@ -1,0 +1,279 @@
+@import "./figtree-font.css";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Girly Pastel Theme */
+    --background: 330 100% 98%; /* Soft pink background */
+    --foreground: 315 60% 35%; /* Deep pink text */
+
+    --card: 300 40% 96%; /* Light lavender card */
+    --card-foreground: 315 60% 35%;
+
+    --popover: 330 100% 95%; /* Lighter pink popover */
+    --popover-foreground: 315 60% 35%;
+
+    --primary: 315 60% 50%; /* Pink primary */
+    --primary-foreground: 330 100% 98%;
+
+    --secondary: 270 100% 90%; /* Pastel purple secondary */
+    --secondary-foreground: 315 60% 35%;
+
+    --muted: 330 100% 95%;
+    --muted-foreground: 315 60% 35%;
+
+    --accent: 270 100% 70%; /* Soft purple accent */
+    --accent-foreground: 330 100% 98%;
+
+    --destructive: 0 84.2% 70.2%; /* Softer red */
+    --destructive-foreground: 330 100% 98%;
+
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 180 100% 40%;
+
+    --radius: 0.5rem;
+
+    /* Neural Network Colors - Adapted for Light Mode */
+    --neural-primary: 180 100% 35%;
+    --neural-secondary: 270 100% 45%;
+    --neural-tertiary: 120 100% 30%;
+
+    /* Gradients - Light Mode */
+    --gradient-cyber: linear-gradient(
+      135deg,
+      hsl(180 100% 35% / 0.1),
+      hsl(270 100% 45% / 0.1)
+    );
+    --gradient-neural: linear-gradient(
+      45deg,
+      hsl(180 100% 35%),
+      hsl(270 100% 45%)
+    );
+    --gradient-glow: radial-gradient(
+      circle,
+      hsl(180 100% 35% / 0.2) 0%,
+      transparent 70%
+    );
+
+    /* Shadows & Glows - Light Mode */
+    --shadow-cyber: 0 0 30px hsl(180 100% 35% / 0.2);
+    --shadow-neural: 0 0 20px hsl(270 100% 45% / 0.3);
+    --shadow-matrix: 0 0 40px hsl(120 100% 30% / 0.15);
+
+    /* Animations */
+    --transition-cyber: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-neural: all 0.5s cubic-bezier(0.4, 0, 0.6, 1);
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 220 27% 8%;
+    --sidebar-primary: 180 100% 35%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 270 50% 85%;
+    --sidebar-accent-foreground: 270 50% 20%;
+    --sidebar-border: 214.3 31.8% 91.4%;
+    --sidebar-ring: 180 100% 35%;
+  }
+
+  .dark {
+    /* Dark Mode - Cyberpunk Theme */
+    --background: 220 27% 5%;
+    --foreground: 210 40% 98%;
+
+    --card: 220 27% 8%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 220 27% 10%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 180 100% 60%;
+    --primary-foreground: 220 27% 5%;
+
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 70%;
+
+    --accent: 270 100% 75%;
+    --accent-foreground: 220 27% 5%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 180 100% 60%;
+
+    /* Neural Network Colors - Dark Mode */
+    --neural-primary: 180 100% 50%;
+    --neural-secondary: 270 100% 70%;
+    --neural-tertiary: 120 100% 50%;
+
+    /* Gradients - Dark Mode */
+    --gradient-cyber: linear-gradient(
+      135deg,
+      hsl(180 100% 50% / 0.1),
+      hsl(270 100% 70% / 0.1)
+    );
+    --gradient-neural: linear-gradient(
+      45deg,
+      hsl(180 100% 50%),
+      hsl(270 100% 70%)
+    );
+    --gradient-glow: radial-gradient(
+      circle,
+      hsl(180 100% 50% / 0.3) 0%,
+      transparent 70%
+    );
+
+    /* Shadows & Glows - Dark Mode */
+    --shadow-cyber: 0 0 30px hsl(180 100% 50% / 0.3);
+    --shadow-neural: 0 0 20px hsl(270 100% 70% / 0.4);
+    --shadow-matrix: 0 0 40px hsl(120 100% 50% / 0.2);
+
+    --sidebar-background: 220 27% 8%;
+    --sidebar-foreground: 210 40% 98%;
+    --sidebar-primary: 180 100% 60%;
+    --sidebar-primary-foreground: 220 27% 5%;
+    --sidebar-accent: 217.2 32.6% 17.5%;
+    --sidebar-accent-foreground: 210 40% 98%;
+    --sidebar-border: 217.2 32.6% 17.5%;
+    --sidebar-ring: 180 100% 60%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-mono;
+    overflow-x: hidden;
+  }
+
+  /* Cyberpunk Typography */
+  .cyber-title {
+    @apply text-transparent bg-clip-text;
+    background-image: var(--gradient-neural);
+    text-shadow: 0 0 20px hsl(var(--neural-primary) / 0.5);
+  }
+
+  .neural-glow {
+    box-shadow: var(--shadow-cyber);
+  }
+
+  .matrix-glow {
+    box-shadow: var(--shadow-matrix);
+  }
+
+  .particle-glow {
+    box-shadow: var(--shadow-neural);
+  }
+
+  /* Scroll Animations */
+  .fade-in {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: var(--transition-neural);
+  }
+
+  .fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* Hover Effects */
+  .tech-card {
+    @apply transition-all duration-300 hover:scale-105;
+    transition: var(--transition-cyber);
+  }
+
+  .tech-card:hover {
+    box-shadow: var(--shadow-cyber);
+    background: var(--gradient-cyber);
+  }
+}
+
+@layer utilities {
+  /* Neural Network Animations */
+  @keyframes neural-pulse {
+    0%,
+    100% {
+      opacity: 0.4;
+      transform: scale(1);
+    }
+
+    50% {
+      opacity: 1;
+      transform: scale(1.05);
+    }
+  }
+
+  @keyframes matrix-rain {
+    0% {
+      transform: translateY(-100vh);
+    }
+
+    100% {
+      transform: translateY(100vh);
+    }
+  }
+
+  @keyframes cyber-glow {
+    0%,
+    100% {
+      box-shadow: 0 0 20px hsl(var(--neural-primary) / 0.3);
+    }
+
+    50% {
+      box-shadow: 0 0 40px hsl(var(--neural-primary) / 0.8);
+    }
+  }
+
+  @keyframes orbit-rotate {
+    from {
+      transform: rotate(0deg);
+    }
+
+    to {
+      transform: rotate(360deg);
+    }
+  }
+
+  .neural-pulse {
+    animation: neural-pulse 2s ease-in-out infinite;
+  }
+
+  .matrix-rain {
+    animation: matrix-rain 3s linear infinite;
+  }
+
+  .cyber-glow {
+    animation: cyber-glow 2s ease-in-out infinite;
+  }
+
+  .orbit-rotate {
+    animation: orbit-rotate 20s linear infinite;
+  }
+
+  /* Custom Gradients */
+  .bg-cyber-gradient {
+    background: var(--gradient-cyber);
+  }
+
+  .bg-neural-gradient {
+    background: var(--gradient-neural);
+  }
+
+  .bg-glow-gradient {
+    background: var(--gradient-glow);
+  }
+}
