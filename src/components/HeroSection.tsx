@@ -66,8 +66,8 @@ const HeroSection = () => {
                 animate={{ opacity: 1 }}
                 transition={{ delay: 0.5, duration: 0.8 }}
               >
-                Software Engineering Student | React, Next.js, Express, MongoDB,
-                Python, Flutter
+                4th-Year Software Engineering Student | Full-Stack, Backend,
+                DevOps &amp; AI/ML
               </motion.div>
 
               <motion.p
@@ -76,11 +76,12 @@ const HeroSection = () => {
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: 0.7, duration: 0.8 }}
               >
-                Hi, I'm Yordanos Teshome, a software engineering student at
-                AAiT. I love building web and mobile apps, solving DSA problems,
-                and learning new technologies. My main stack includes React,
-                Next.js, Express, MongoDB, Python, and Flutter. Let's connect
-                and create something awesome!
+                Hi, I'm Yordanos Teshome Gudeta, a 4th-year (1st semester)
+                Software Engineering student at Addis Ababa University (5-Kilo
+                Campus, Expected 2027). I work as a Backend-Focused Full-Stack
+                Developer at INSA and System Engineer at ECySA, building
+                scalable web &amp; mobile apps, cloud-native infrastructure,
+                secure systems, and LLM-powered applications.
               </motion.p>
 
               <motion.div
@@ -110,7 +111,7 @@ const HeroSection = () => {
                   size="lg"
                   className="particle-glow hover:scale-105 transition-all duration-300 border-neural-primary text-neural-primary hover:bg-neural-primary hover:text-background"
                 >
-                  <a href="/cv.pdf" download>
+                  <a href="./cv.pdf" download="Yordanos_Teshome_Resume.pdf">
                     <Download className="mr-2 h-5 w-5" />
                     Download CV
                   </a>
@@ -132,7 +133,7 @@ const HeroSection = () => {
                   </a>
 
                   <a
-                    href="https://www.linkedin.com/in/yordanos-teshome-910462350"
+                    href="https://www.linkedin.com/in/yordanosteshomeg/"
                     target="_blank"
                     rel="noopener noreferrer"
                   >
@@ -180,8 +181,8 @@ const HeroSection = () => {
               <div className="rounded-full p-2 md:p-3 bg-gradient-to-br from-teal-400/20 via-cyan-300/10 to-sky-400/10">
                 <div className="rounded-full overflow-hidden bg-background/10 w-44 h-44 md:w-64 md:h-64 lg:w-[20rem] lg:h-[20rem] shadow-2xl transform transition-transform duration-500 hover:scale-105">
                   <img
-                    src="./me.png"
-                    alt="Yordanos Teshome"
+                    src="./me..jpg"
+                    alt="Yordanos Teshome Gudeta"
                     className="w-full h-full object-cover block"
                     loading="lazy"
                   />

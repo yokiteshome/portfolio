@@ -16,72 +16,95 @@ type ProjectMedia = {
 
 const projects = [
   {
-    title: "Moodle Customization",
-    category: "Web & Education",
+    title: "AFLEX – Learning Management System (LMS)",
+    category: "Full-Stack Development",
     description:
-      "Customized Moodle LMS for university use, adding new modules, user roles, and improved UI/UX for students and instructors.",
-    tech: ["PHP", "Moodle", "JavaScript", "MySQL", "CSS"],
+      "Designed and developed a comprehensive Learning Management System with Moodle-equivalent functionality, supporting course creation and management, user administration, learning activities, assessments, and student progress tracking.",
+    tech: ["React", "Node.js", "Express.js", "MongoDB", "REST APIs"],
     icon: <Code className="h-8 w-8" />,
     color: "neural-primary",
     features: [
-      "Custom modules",
-      "Role-based access",
-      "Enhanced UI/UX",
-      "Course management",
-      "Student analytics",
-    ],
-    media: [],
-  },
-  {
-    title: "Clinic Management System",
-    category: "Mobile & Web",
-    description:
-      "A complete clinic management solution with both web and mobile apps. Features include patient records, appointment scheduling, billing, and notifications.",
-    tech: ["Flutter", "ReactJS", "Express.js", "MongoDB", "Node.js"],
-    icon: <Shield className="h-8 w-8" />,
-    color: "neural-secondary",
-    features: [
-      "Patient record management",
-      "Appointment scheduling",
-      "Billing system",
-      "Push notifications",
-      "Admin dashboard",
-    ],
-    media: [],
-  },
-  {
-    title: "Ecommerce Platform",
-    category: "Mobile & Web",
-    description:
-      "A full-featured ecommerce solution built with Flutter for mobile and Express for backend, integrated with Telebirr for secure payments. Includes product catalog, cart, order management, and real-time notifications.",
-    tech: ["Flutter", "Express.js", "MongoDB", "Node.js", "Telebirr API"],
-    icon: <ShoppingCart className="h-8 w-8" />,
-    color: "neural-secondary",
-    features: [
-      "Mobile-first design",
-      "Telebirr payment integration",
-      "Order tracking",
-      "Admin dashboard",
-      "Push notifications",
+      "Course creation & management",
+      "User administration & assessments",
+      "Instructor & student workflows",
+      "Assignment management & notifications",
+      "Certificate generation & progress tracking",
     ],
     media: [
-      { type: "image", src: "/projects/ecommerce.jpg" },
-      { type: "image", src: "/projects/ecommerce2.jpg" },
+      { type: "image", src: "./projects/aflex1.png" },
+      { type: "image", src: "./projects/aflex2.png" },
     ] as ProjectMedia[],
   },
   {
-    title: "Mini Git",
-    category: "Dev Tools",
+    title: "AI-Integrated National Healthcare Management System",
+    category: "MERN, AI, REST APIs",
     description:
-      "A simplified version control system inspired by Git, built for learning and experimentation. Supports basic commit, branch, and merge operations.",
-    tech: ["Python", "CLI", "File System"],
-    icon: <Github className="h-8 w-8" />,
+      "Built a multi-role healthcare platform for patients, clinics, doctors, pharmacies, ambulances, reservations, referrals, and administration; designed authentication, RBAC, database models, and AI-assisted workflows.",
+    tech: ["MongoDB", "Express.js", "React", "Node.js", "AI", "REST APIs"],
+    icon: <Bot className="h-8 w-8" />,
+    color: "neural-secondary",
+    features: [
+      "Multi-role RBAC (patients, clinics, doctors, pharmacies)",
+      "Ambulance, reservation & referral workflows",
+      "Authentication & scalable database models",
+      "AI-assisted healthcare workflows",
+    ],
+    media: [
+      { type: "image", src: "./projects/hospital1.png" },
+      { type: "image", src: "./projects/hospital2.png" },
+    ] as ProjectMedia[],
+  },
+  {
+    title: "FELGULGN – Job Matching Platform",
+    category: "Flutter, Node.js, MongoDB",
+    description:
+      "Built a cross-platform platform connecting employers and job seekers through job discovery, applications, and hiring workflows.",
+    tech: ["Flutter", "Node.js", "MongoDB", "REST APIs"],
+    icon: <Zap className="h-8 w-8" />,
     color: "neural-tertiary",
     features: [
-      "Commit and branch management",
-      "Simple merge operations",
-      "CLI interface",
-      "Educational purpose",
+      "Cross-platform mobile experience",
+      "Job discovery & search",
+      "Application submission & tracking",
+      "Employer hiring workflows",
+    ],
+    media: [],
+  },
+  {
+    title: "UPICK.LIVE – E-commerce Platform",
+    category: "Node.js, React, MongoDB",
+    description:
+      "Co-developed and deployed an e-commerce platform with seller registration, inventory, product management, product sharing, COD, and digital payments.",
+    tech: ["Node.js", "React", "MongoDB", "REST APIs", "Digital Payments"],
+    icon: <ShoppingCart className="h-8 w-8" />,
+    color: "neural-secondary",
+    features: [
+      "Seller registration & onboarding",
+      "Inventory & product management",
+      "Product sharing",
+      "Cash-on-delivery (COD) & digital payments",
+    ],
+    media: [
+      { type: "image", src: "./projects/upick1.png" },
+      { type: "image", src: "./projects/upick2.png" },
+      { type: "video", src: "./projects/upick3.mp4" },
+      { type: "image", src: "./projects/ecommerce.jpg" },
+      { type: "image", src: "./projects/ecommerce2.jpg" },
+    ] as ProjectMedia[],
+  },
+  {
+    title: "INSA CyberTalent Portal",
+    category: "React, Node.js, MongoDB",
+    description:
+      "Developed registration, authentication, RBAC, and administrative workflows for CyberTalent program management.",
+    tech: ["React", "Node.js", "MongoDB", "RBAC", "REST APIs"],
+    icon: <Shield className="h-8 w-8" />,
+    color: "neural-primary",
+    features: [
+      "Candidate registration",
+      "Authentication & role-based access control (RBAC)",
+      "Administrative workflows",
+      "CyberTalent program management",
     ],
     media: [],
   },
@@ -113,9 +136,9 @@ const ProjectsSection = () => {
             My Projects
           </h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-            Here are some projects I've built and contributed to as a software
-            engineering student. I love working with React, Next.js, Express,
-            MongoDB, Python, and Flutter.
+            Selected full-stack, AI-integrated, mobile, and security-focused
+            platforms I've designed and built across academic, industry, and
+            freelance work.
           </p>
         </motion.div>
 

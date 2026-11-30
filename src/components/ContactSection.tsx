@@ -46,7 +46,7 @@ const socialLinks = [
   },
   {
     label: "LinkedIn",
-    href: "https://www.linkedin.com/in/yordanos-teshome-910462350",
+    href: "https://www.linkedin.com/in/yordanosteshomeg/",
     icon: <Linkedin className="h-6 w-6" />,
     color: "neural-secondary",
   },
@@ -68,9 +68,10 @@ const ContactSection = () => {
             Contact Me
           </h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-            I'm Yordanos Teshome, a software engineering student passionate
-            about building web and mobile apps. Feel free to reach out for
-            collaboration, questions, or just to say hi!
+            I'm Yordanos Teshome Gudeta, a 4th-year Software Engineering student
+            at Addis Ababa University (5-Kilo Campus, Expected 2027). Available
+            for a 13–17 week full-time Summer 2027 internship, backend &amp;
+            full-stack roles, or technical collaborations.
           </p>
         </motion.div>
 
@@ -228,14 +229,21 @@ const ContactSection = () => {
                     viewport={{ once: true }}
                   >
                     <Button
+                      asChild
                       variant="outline"
                       size="lg"
                       className={`w-full justify-start border-${social.color}/30 hover:border-${social.color} hover:bg-${social.color}/10 transition-all duration-300 hover:scale-105`}
                     >
-                      <div className={`text-${social.color}`}>
-                        {social.icon}
-                      </div>
-                      <span className="ml-3">{social.label}</span>
+                      <a
+                        href={social.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        <div className={`text-${social.color}`}>
+                          {social.icon}
+                        </div>
+                        <span className="ml-3">{social.label}</span>
+                      </a>
                     </Button>
                   </motion.div>
                 ))}
@@ -250,7 +258,7 @@ const ContactSection = () => {
               <div className="grid grid-cols-2 gap-4 text-center">
                 <div>
                   <div className="text-2xl font-bold text-neural-primary">
-                    2+
+                    3+
                   </div>
                   <div className="text-sm text-muted-foreground">
                     Years Experience
@@ -258,26 +266,26 @@ const ContactSection = () => {
                 </div>
                 <div>
                   <div className="text-2xl font-bold text-neural-secondary">
-                    30+
+                    4th Year
                   </div>
                   <div className="text-sm text-muted-foreground">
-                    Projects Completed
+                    Sem 1 · Expected 2027
                   </div>
                 </div>
                 <div>
                   <div className="text-2xl font-bold text-neural-tertiary">
-                    24/7
+                    Summer 2027
                   </div>
                   <div className="text-sm text-muted-foreground">
-                    Availability
+                    13–17 Wk Internship
                   </div>
                 </div>
                 <div>
-                  <div className="text-2xl font-bold text-neural-primary">
-                    100%
+                  <div className="text-lg md:text-xl font-bold text-neural-primary leading-tight">
+                    English, Amharic &amp; Oromifa
                   </div>
-                  <div className="text-sm text-muted-foreground">
-                    Client Satisfaction
+                  <div className="text-sm text-muted-foreground mt-1">
+                    Professional Proficiency
                   </div>
                 </div>
               </div>

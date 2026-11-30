@@ -37,7 +37,7 @@ const Index = () => {
       <footer className="relative z-10 py-8 px-4 border-t border-neural-primary/20">
         <div className="max-w-6xl mx-auto text-center">
           <p className="text-muted-foreground font-mono">
-            © 2025 Yordanos Teshome.
+            © 2026 Yordanos Teshome.
           </p>
         </div>
       </footer>

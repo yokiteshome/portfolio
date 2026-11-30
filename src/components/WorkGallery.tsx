@@ -7,10 +7,14 @@ type WorkGalleryProps = {
 };
 
 const defaultImages = [
-  "./projects/ecommerce.jpg",
-  "./projects/ecommerce2.jpg",
+  "./projects/aflex1.png",
+  "./projects/aflex2.png",
+  "./projects/upick1.png",
+  "./projects/upick2.png",
   "./projects/hospital1.png",
   "./projects/hospital2.png",
+  "./projects/ecommerce.jpg",
+  "./projects/ecommerce2.jpg",
 ];
 
 export default function WorkGallery({

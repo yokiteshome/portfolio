@@ -64,7 +64,7 @@ const Navbar = () => {
           Yordanos Teshome
         </span>
         <span className="hidden md:inline px-2 text-primary text-xs">
-          Software Engineering Student
+          4th-Year Software Engineering Student
         </span>
       </div>
 

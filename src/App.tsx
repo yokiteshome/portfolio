@@ -8,18 +8,21 @@ import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
 
+const basename =
+  typeof window !== "undefined" &&
+  window.location.pathname.startsWith("/portfolio")
+    ? "/portfolio"
+    : "";
+
 const App = () => (
   <QueryClientProvider client={queryClient}>
     <TooltipProvider>
       <Toaster />
       <Sonner />
-      {/* Original with basename for GitHub Pages or subfolder deployment */}
-      {/* <BrowserRouter basename="/portfolio"> */}
-
-      {/* Local development version without basename */}
-      <BrowserRouter>
+      <BrowserRouter basename={basename}>
         <Routes>
           <Route path="/" element={<Index />} />
+          <Route path="/portfolio" element={<Index />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
         </Routes>

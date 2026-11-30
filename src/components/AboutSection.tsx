@@ -17,39 +17,48 @@ import {
 // --- DATA (no changes) ---
 const timelineData = [
   {
-    year: "2021",
+    year: "2023/24",
     title: "Started Software Engineering",
-    organization: "Addis Ababa University",
+    organization: "Addis Ababa University – 5-Kilo Campus",
     description:
-      "Began my journey in software engineering, learning the fundamentals and building my first web and mobile apps.",
+      "Began my B.Sc. in Software Engineering (Expected 2027) and started building web and cross-platform mobile applications, backend APIs, and databases through freelance and private projects.",
     color: "neural-primary",
     icon: GraduationCap,
   },
   {
-    year: "2022",
-    title: "First Major Projects",
-    organization: "Personal & Academic",
+    year: "2025–Present",
+    title: "Backend-Focused Full-Stack Developer",
+    organization: "Information Network Security Administration (INSA)",
     description:
-      "Developed a clinic management system (web & app) and customized Moodle for university use.",
+      "Develop backend services and REST APIs with emphasis on correctness, scalability, maintainability, and security across Node.js, Express.js, MongoDB, Docker, Kubernetes, Git, and Redis.",
     color: "neural-secondary",
     icon: Code,
   },
   {
-    year: "2023",
-    title: "Expanding Skills",
-    organization: "Freelance & Learning",
+    year: "2025–Now",
+    title: "System Engineer & Technical Leadership",
+    organization: "Ethiopian Cybersecurity Association (ECySA)",
     description:
-      "Built an ecommerce platform and a mini Git CLI tool. Continued to improve my skills in React, Next.js, Express, MongoDB, Python, and Flutter.",
+      "Work on secure systems, integrations, infrastructure, vulnerability mitigation, and secure coding while coordinating technical work, supporting team members, and contributing to project execution.",
     color: "neural-tertiary",
-    icon: Sparkles,
+    icon: Shield,
   },
   {
-    year: "2024-Present",
-    title: "DSA & LeetCode",
-    organization: "Personal Growth",
+    year: "Aug–Sep 2026",
+    title: "Advanced Technical Training",
+    organization: "Huawei, Red Hat, OpenStack & VMware",
     description:
-      "Focused on data structures, algorithms, and competitive programming. Solved hundreds of LeetCode problems and participated in coding challenges.",
+      "Completed Huawei in-person training in E2E DevOps, Kubernetes deployment & O&M, DeepSeek, LLM fine-tuning, and end-to-end LLM app development, plus Linux, OpenStack cloud, and VMware virtualization.",
     color: "neural-primary",
+    icon: CloudCog,
+  },
+  {
+    year: "4th Year · Sem 1",
+    title: "Software Engineering & Summer 2027 Ready",
+    organization: "Addis Ababa University – 5-Kilo Campus",
+    description:
+      "Currently a 4th-year, 1st-semester Software Engineering student focusing on AI/ML, Cybersecurity, Software Architecture, and scalable systems—available for a 13–17 week full-time Summer 2027 internship. Professional proficiency in English, Amharic, and Oromifa.",
+    color: "neural-secondary",
     icon: BrainCircuit,
   },
 ];
@@ -57,23 +66,23 @@ const timelineData = [
 const focusAreas = [
   {
     icon: Code,
-    title: "Full-Stack Development",
+    title: "Full-Stack & Backend Systems",
     description:
-      "Building modern web and mobile applications using React, Next.js, Express, MongoDB, Python, and Flutter.",
+      "Building scalable web and cross-platform mobile apps, REST APIs, and RBAC architectures using Node.js, Express.js, NestJS, React, Next.js, Flutter, and MongoDB.",
     color: "var(--color-neural-primary)",
   },
   {
     icon: BrainCircuit,
-    title: "DSA & Problem Solving",
+    title: "Cloud, DevOps & AI/ML",
     description:
-      "Practicing data structures and algorithms, solving LeetCode problems, and preparing for coding interviews.",
+      "Deploying containerized infrastructure with Docker, Kubernetes, Redis, and Linux while building end-to-end LLM applications and fine-tuned models (DeepSeek).",
     color: "var(--color-neural-tertiary)",
   },
   {
-    icon: GraduationCap,
-    title: "Continuous Learning",
+    icon: ShieldCheck,
+    title: "Cybersecurity & CS Fundamentals",
     description:
-      "Taking courses in Java, Python, and C++. Always exploring new technologies and best practices.",
+      "Applying secure coding, network security, and vulnerability mitigation in production systems, grounded in Data Structures, Algorithms, OOP, and Software Architecture.",
     color: "var(--color-neural-secondary)",
   },
 ];
@@ -224,8 +233,9 @@ const AboutSection = () => {
             <span className="relative inline-block">Journey</span>
           </h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-            From high school prodigy to enterprise-level software architect, my
-            path has been defined by curiosity, innovation, and impact.
+            From starting Software Engineering at Addis Ababa University to
+            building secure, scalable systems at INSA and ECySA, my path is
+            driven by engineering rigor, curiosity, and impact.
           </p>
         </motion.div>
 

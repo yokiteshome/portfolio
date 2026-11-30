@@ -22,31 +22,86 @@ import {
 
 const techCategories = [
   {
-    title: "Frontend & Mobile",
+    title: "Languages & CS",
     color: "neural-primary",
+    icon: <Code2 className="h-8 w-8" />,
+    technologies: [
+      {
+        name: "Python",
+        level: "Advanced",
+        years: "3+",
+        icon: <Terminal className="h-4 w-4" />,
+      },
+      {
+        name: "JavaScript / TypeScript",
+        level: "Expert",
+        years: "3+",
+        icon: <Code2 className="h-4 w-4" />,
+      },
+      {
+        name: "C++ & Java",
+        level: "Advanced",
+        years: "2+",
+        icon: <Cpu className="h-4 w-4" />,
+      },
+      {
+        name: "SQL & DSA / OOP",
+        level: "Advanced",
+        years: "3+",
+        icon: <Database className="h-4 w-4" />,
+      },
+    ],
+  },
+  {
+    title: "Backend & APIs",
+    color: "neural-secondary",
+    icon: <Server className="h-8 w-8" />,
+    technologies: [
+      {
+        name: "Node.js & Express.js",
+        level: "Expert",
+        years: "2+",
+        icon: <Server className="h-4 w-4" />,
+      },
+      {
+        name: "NestJS",
+        level: "Advanced",
+        years: "1+",
+        icon: <Zap className="h-4 w-4" />,
+      },
+      {
+        name: "MongoDB",
+        level: "Expert",
+        years: "2+",
+        icon: <Database className="h-4 w-4" />,
+      },
+      {
+        name: "REST APIs & Auth / RBAC",
+        level: "Expert",
+        years: "2+",
+        icon: <Globe className="h-4 w-4" />,
+      },
+    ],
+  },
+  {
+    title: "Web & Mobile",
+    color: "neural-tertiary",
     icon: <Smartphone className="h-8 w-8" />,
     technologies: [
       {
-        name: "NextJs",
-        level: "Advanced",
-        years: "1+",
+        name: "React & Next.js",
+        level: "Expert",
+        years: "2+",
         icon: <AppWindow className="h-4 w-4" />,
       },
       {
         name: "Flutter",
-        level: "Intermediate",
-        years: "1+",
+        level: "Advanced",
+        years: "2+",
         icon: <Smartphone className="h-4 w-4" />,
       },
       {
-        name: "React",
-        level: "Advanced",
-        years: "1+",
-        icon: <Code2 className="h-4 w-4" />,
-      },
-
-      {
-        name: "HTML/CSS/JS",
+        name: "HTML / CSS / JS",
         level: "Expert",
         years: "3+",
         icon: <Code2 className="h-4 w-4" />,
@@ -54,53 +109,83 @@ const techCategories = [
     ],
   },
   {
-    title: "Backend & Cloud",
-    color: "neural-secondary",
+    title: "Infrastructure & Cloud",
+    color: "neural-primary",
     icon: <Cloud className="h-8 w-8" />,
     technologies: [
       {
-        name: "Node.js",
+        name: "Docker & Kubernetes",
         level: "Advanced",
         years: "1+",
-        icon: <Server className="h-4 w-4" />,
+        icon: <Container className="h-4 w-4" />,
       },
       {
-        name: "Express.js",
-        level: "Advanced",
-        years: "1+",
-        icon: <Zap className="h-4 w-4" />,
-      },
-      {
-        name: "Firebase",
-        level: "Expert",
+        name: "Redis",
+        level: "Intermediate",
         years: "1+",
         icon: <Database className="h-4 w-4" />,
       },
-    ],
-  },
-  // Only keep categories and technologies you actually know and use
-  {
-    title: "Development Tools",
-    color: "neural-secondary",
-    icon: <Settings className="h-8 w-8" />,
-    technologies: [
       {
         name: "Git & GitHub",
         level: "Expert",
-        years: "2+",
+        years: "3+",
         icon: <Code2 className="h-4 w-4" />,
       },
       {
-        name: "REST APIs",
-        level: "intermediate",
+        name: "Linux / Unix",
+        level: "Advanced",
+        years: "2+",
+        icon: <Terminal className="h-4 w-4" />,
+      },
+    ],
+  },
+  {
+    title: "AI / ML",
+    color: "neural-secondary",
+    icon: <Brain className="h-8 w-8" />,
+    technologies: [
+      {
+        name: "LLM Applications",
+        level: "Advanced",
         years: "1+",
-        icon: <Globe className="h-4 w-4" />,
+        icon: <Brain className="h-4 w-4" />,
       },
       {
-        name: "Agile Methodologies",
+        name: "LLM Fine-Tuning",
+        level: "Intermediate",
+        years: "1+",
+        icon: <Cpu className="h-4 w-4" />,
+      },
+      {
+        name: "DeepSeek & Generative AI",
         level: "Intermediate",
         years: "1+",
         icon: <Zap className="h-4 w-4" />,
+      },
+    ],
+  },
+  {
+    title: "Security",
+    color: "neural-tertiary",
+    icon: <Shield className="h-8 w-8" />,
+    technologies: [
+      {
+        name: "Secure Coding",
+        level: "Advanced",
+        years: "1+",
+        icon: <Lock className="h-4 w-4" />,
+      },
+      {
+        name: "Network Security",
+        level: "Intermediate",
+        years: "1+",
+        icon: <Network className="h-4 w-4" />,
+      },
+      {
+        name: "Vulnerability Mitigation",
+        level: "Advanced",
+        years: "1+",
+        icon: <Shield className="h-4 w-4" />,
       },
     ],
   },
@@ -134,11 +219,9 @@ const TechStackSection = () => {
             Tech Arsenal
           </h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-            Here are the main technologies and tools I use as a software
-            engineering student. I love building web and mobile apps, working
-            with modern frameworks, and always learning new things. My stack
-            includes React, Next.js, Express, MongoDB, Python, Flutter, and
-            more. I'm always exploring new tech!
+            Languages, frameworks, cloud infrastructure, AI/ML tools, and
+            security practices I use to build production-grade backend, web,
+            and mobile systems.
           </p>
         </motion.div>
 
@@ -225,10 +308,11 @@ const TechStackSection = () => {
               Always Learning
             </h3>
             <p className="text-lg text-muted-foreground leading-relaxed">
-              Technology evolves rapidly, and so do I. Currently diving deeper
-              into advanced Kubernetes orchestration, exploring edge computing
-              with WebAssembly, and pushing the boundaries of AI-driven
-              development tools.
+              Backed by technical training from Huawei (E2E DevOps, Kubernetes
+              O&amp;M, DeepSeek, LLM fine-tuning), Red Hat Linux, OpenStack
+              cloud infrastructure, and VMware virtualization—continuously
+              deepening my expertise in distributed systems, AI engineering, and
+              application security.
             </p>
           </Card>
         </motion.div>
